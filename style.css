@@ -1,0 +1,25 @@
+:root{
+  --bg:#070707; --muted:#bdb6ad; --gold:#c9a34a; --accent:#f5e9c8;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:linear-gradient(180deg,var(--bg),#0a0a0a 60%);color:var(--muted);font-family:Inter,system-ui,Arial,Helvetica,sans-serif;line-height:1.6}
+.container{max-width:1100px;margin:0 auto;padding:0 20px}
+header{display:flex;align-items:center;justify-content:space-between;padding:18px 20px;position:sticky;top:0;z-index:50;background:transparent}
+.logo img{height:56px}
+nav a{color:var(--muted);text-decoration:none;margin-left:18px;padding:8px 10px;border-radius:8px}
+nav a.active, nav a:hover{color:#fff;background:linear-gradient(90deg, rgba(201,163,74,0.12), transparent);border:1px solid rgba(201,163,74,0.09)}
+.hero{display:flex;align-items:center;gap:30px;padding:60px 20px}
+.hero-text h1{font-size:40px;color:var(--accent);margin-bottom:10px}
+.hero-text p{color:var(--muted);margin-bottom:18px}
+.hero-img img{width:320px;border-radius:10px;box-shadow:0 12px 40px rgba(0,0,0,0.6)}
+.btn{display:inline-block;padding:12px 20px;border-radius:10px;background:linear-gradient(90deg,var(--gold),#b78f3f);color:#07120a;font-weight:700;text-decoration:none}
+.section{padding:36px 20px}
+.product-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+.product-card{background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);padding:18px;border-radius:12px;text-align:center;border:1px solid rgba(255,255,255,0.02)}
+.product-card img{width:100%;height:220px;object-fit:cover;border-radius:8px;margin-bottom:10px}
+.footer{padding:24px 20px;text-align:center;color:rgba(255,255,255,0.5);border-top:1px solid rgba(255,255,255,0.02);margin-top:30px}
+.whatsapp-float{position:fixed;right:18px;bottom:18px;background:linear-gradient(90deg,var(--gold),#b78f3f);color:#07120a;padding:10px 14px;border-radius:999px;font-weight:700;text-decoration:none;box-shadow:0 12px 30px rgba(201,163,74,0.15)}
+/* Animated bits */
+.hero-text h1{animation:slideUp .7s ease both}
+@keyframes slideUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:900px){.hero{flex-direction:column}.hero-img img{width:220px}}
